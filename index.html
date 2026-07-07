@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Invitación Digital</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS -->
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- MUSICA -->
+
+    <audio id="musica" loop>
+        <source src="assets/music/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <!-- PORTADA -->
+
+    <header class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="top-text" id="subtitulo"></p>
+
+            <h1 id="nombre"></h1>
+
+            <p class="fechaHero" id="fecha"></p>
+
+        </div>
+
+    </header>
+
+    <!-- FRASE -->
+
+    <section class="frase" data-aos="fade-up">
+
+        <h2>
+
+            Hay momentos inolvidables que se guardan para siempre en el corazón.
+
+        </h2>
+
+        <p>
+
+            Por eso quiero que compartas conmigo este día tan especial.
+
+        </p>
+
+    </section>
+
+    <!-- CONTADOR -->
+
+    <section class="contador" data-aos="fade-up">
+
+        <h2>Faltan...</h2>
+
+        <div class="contador-grid">
+
+            <div class="item">
+                <span id="dias">00</span>
+                <p>Días</p>
+            </div>
+
+            <div class="item">
+                <span id="horas">00</span>
+                <p>Horas</p>
+            </div>
+
+            <div class="item">
+                <span id="minutos">00</span>
+                <p>Minutos</p>
+            </div>
+
+            <div class="item">
+                <span id="segundos">00</span>
+                <p>Segundos</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LUGAR -->
+
+    <section class="bloque" data-aos="fade-up">
+
+        <i class="fa-solid fa-location-dot icono"></i>
+
+        <h2>Lugar</h2>
+
+        <h3 id="salon"></h3>
+
+        <p id="direccion"></p>
+
+        <a id="maps" target="_blank" class="boton">
+
+            Cómo llegar
+
+        </a>
+
+    </section>
+
+    <!-- DRESS CODE -->
+
+    <section class="bloque" data-aos="fade-up">
+
+        <i class="fa-solid fa-shirt icono"></i>
+
+        <h2>Dress Code</h2>
+
+        <p id="dresscode"></p>
+
+    </section>
+
+    <!-- INSTAGRAM -->
+
+    <section class="bloque" data-aos="fade-up">
+
+        <i class="fa-brands fa-instagram icono"></i>
+
+        <h2>Instagram</h2>
+
+        <p>
+
+            Compartí tus fotos usando
+
+        </p>
+
+        <a id="instagram" class="boton" target="_blank">
+
+            @usuario
+
+        </a>
+
+    </section>
+
+    <!-- REGALOS -->
+
+    <section class="bloque" data-aos="fade-up">
+
+        <i class="fa-solid fa-gift icono"></i>
+
+        <h2>Regalos</h2>
+
+        <p>
+
+            Si deseás hacerme un regalo, podés hacerlo mediante el siguiente alias.
+
+        </p>
+
+        <div class="aliasBox">
+
+            <span id="alias"></span>
+
+            <button id="copiarAlias">
+
+                Copiar
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CONFIRMACION -->
+
+    <section class="bloque" data-aos="fade-up">
+
+        <i class="fa-solid fa-heart icono"></i>
+
+        <h2>Confirmación</h2>
+
+        <p>
+
+            Tu presencia es muy importante.
+
+            <br>
+
+            Confirmá tu asistencia completando el formulario.
+
+        </p>
+
+        <a id="confirmar" class="boton" target="_blank">
+
+            Confirmar asistencia
+
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            ¡Te espero para compartir una noche inolvidable!
+
+        </p>
+
+    </footer>
+
+    <!-- LIBRERIAS -->
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+
+        AOS.init({
+
+            duration:1200,
+
+            once:true
+
+        });
+
+    </script>
+
+    <!-- CONFIG -->
+
+    <script src="config.js"></script>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

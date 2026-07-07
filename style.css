@@ -1,0 +1,1303 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#faf7f5;
+
+    color:#444;
+
+    font-family:'Montserrat',sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+/* ===========================
+   VARIABLES
+=========================== */
+
+:root{
+
+    --principal:#c8a97e;
+
+    --secundario:#ffffff;
+
+    --texto:#444;
+
+    --gris:#f5f5f5;
+
+    --sombra:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    background:url("assets/img/portada.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    color:white;
+
+    width:90%;
+
+}
+
+.top-text{
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    font-size:15px;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:90px;
+
+    font-weight:600;
+
+}
+
+.fechaHero{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+}
+
+/* ===========================
+   SECCIONES
+=========================== */
+
+section{
+
+    padding:90px 25px;
+
+    text-align:center;
+
+}
+
+section h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:50px;
+
+    color:var(--principal);
+
+    margin-bottom:30px;
+
+}
+
+section p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   FRASE
+=========================== */
+
+.frase{
+
+    background:white;
+
+}
+
+.frase h2{
+
+    color:#444;
+
+    font-size:42px;
+
+}
+
+.frase p{
+
+    margin-top:25px;
+
+}
+
+/* ===========================
+   CONTADOR
+=========================== */
+
+.contador{
+
+    background:var(--gris);
+
+}
+
+.contador-grid{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+.item{
+
+    width:140px;
+
+    height:140px;
+
+    background:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:var(--sombra);
+
+}
+
+.item span{
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    color:var(--principal);
+
+}
+
+.item p{
+
+    margin-top:8px;
+
+    font-size:16px;
+
+}
+
+/* ===========================
+   BLOQUES
+=========================== */
+
+.bloque{
+
+    background:white;
+
+}
+
+.icono{
+
+    font-size:50px;
+
+    color:var(--principal);
+
+    margin-bottom:25px;
+
+}
+
+.bloque h3{
+
+    font-size:30px;
+
+    margin-top:15px;
+
+    margin-bottom:15px;
+
+    font-family:'Cormorant Garamond',serif;
+
+}
+
+.bloque p{
+
+    margin-bottom:30px;
+
+}
+
+/* ===========================
+   BOTONES
+=========================== */
+
+.boton{
+
+    display:inline-block;
+
+    padding:16px 40px;
+
+    background:var(--principal);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    box-shadow:var(--sombra);
+
+}
+
+.boton:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   MUSICA
+=========================== */
+
+#musicBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--principal);
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    z-index:999;
+
+    box-shadow:var(--sombra);
+
+    transition:.3s;
+
+}
+
+#musicBtn:hover{
+
+    transform:scale(1.1);
+
+}
+/* ===========================
+   ALIAS
+=========================== */
+
+.aliasBox{
+
+    max-width:500px;
+
+    margin:35px auto 0;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:var(--sombra);
+
+}
+
+#alias{
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:var(--principal);
+
+    word-break:break-word;
+
+}
+
+#copiarAlias{
+
+    border:none;
+
+    background:var(--principal);
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#copiarAlias:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    padding:60px 20px;
+
+    text-align:center;
+
+}
+
+footer p{
+
+    font-size:18px;
+
+    opacity:.9;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a{
+
+    cursor:pointer;
+
+}
+
+a:hover{
+
+    opacity:.95;
+
+}
+
+/* ===========================
+   IFRAME
+=========================== */
+
+iframe{
+
+    width:100%;
+
+    max-width:900px;
+
+    height:350px;
+
+    border:none;
+
+    border-radius:20px;
+
+    margin-top:35px;
+
+    box-shadow:var(--sombra);
+
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero-content{
+
+    animation:aparecer 1.8s ease;
+
+}
+
+.boton{
+
+    transition:
+    background .3s,
+    transform .3s,
+    box-shadow .3s;
+
+}
+
+.boton:hover{
+
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--principal);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eee;
+
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:900px){
+
+.hero h1{
+
+    font-size:70px;
+
+}
+
+section h2{
+
+    font-size:42px;
+
+}
+
+.item{
+
+    width:120px;
+
+    height:120px;
+
+}
+
+.item span{
+
+    font-size:36px;
+
+}
+
+}
+
+/* ===========================
+   CELULAR
+=========================== */
+
+@media(max-width:768px){
+
+.hero{
+
+    height:100svh;
+
+    padding:20px;
+
+}
+
+.hero h1{
+
+    font-size:56px;
+
+}
+
+.top-text{
+
+    font-size:13px;
+
+    letter-spacing:3px;
+
+}
+
+.fechaHero{
+
+    font-size:18px;
+
+}
+
+section{
+
+    padding:70px 20px;
+
+}
+
+section h2{
+
+    font-size:36px;
+
+}
+
+section p{
+
+    font-size:16px;
+
+}
+
+.contador-grid{
+
+    gap:18px;
+
+}
+
+.item{
+
+    width:95px;
+
+    height:95px;
+
+}
+
+.item span{
+
+    font-size:30px;
+
+}
+
+.item p{
+
+    font-size:14px;
+
+}
+
+.aliasBox{
+
+    flex-direction:column;
+
+}
+
+#musicBtn{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:20px;
+
+    right:18px;
+
+    bottom:18px;
+
+}
+
+.boton{
+
+    width:100%;
+
+    max-width:320px;
+
+}
+
+}
+/* ===========================
+   TARJETAS PREMIUM
+=========================== */
+
+.bloque{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.bloque::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    background:rgba(200,169,126,.08);
+
+    border-radius:50%;
+
+    top:-120px;
+
+    right:-120px;
+
+}
+
+.bloque::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:180px;
+
+    background:rgba(200,169,126,.05);
+
+    border-radius:50%;
+
+    bottom:-90px;
+
+    left:-90px;
+
+}
+
+.bloque>*{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ===========================
+   ICONOS
+=========================== */
+
+.icono{
+
+    transition:.4s;
+
+}
+
+.bloque:hover .icono{
+
+    transform:scale(1.15) rotate(8deg);
+
+}
+
+/* ===========================
+   BOTONES PREMIUM
+=========================== */
+
+.boton{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.boton::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.25);
+
+    transform:skewX(-30deg);
+
+    transition:.7s;
+
+}
+
+.boton:hover::before{
+
+    left:130%;
+
+}
+
+/* ===========================
+   CONTADOR
+=========================== */
+
+.item{
+
+    transition:.35s;
+
+}
+
+.item:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.18);
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    height:170px;
+
+    background:linear-gradient(to top,#faf7f5,transparent);
+
+    z-index:1;
+
+}
+
+/* ===========================
+   FRASE
+=========================== */
+
+.frase{
+
+    position:relative;
+
+}
+
+.frase::before{
+
+    content:"❦";
+
+    display:block;
+
+    color:var(--principal);
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================
+   TITULOS
+=========================== */
+
+section h2{
+
+    position:relative;
+
+    display:inline-block;
+
+    padding-bottom:15px;
+
+}
+
+section h2::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:80px;
+
+    height:2px;
+
+    background:var(--principal);
+
+}
+
+/* ===========================
+   IMAGENES
+=========================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+.hero img{
+
+    width:100%;
+
+}
+
+/* ===========================
+   SEPARADORES
+=========================== */
+
+.divisor{
+
+    width:120px;
+
+    height:2px;
+
+    background:var(--principal);
+
+    margin:50px auto;
+
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+
+@keyframes flotar{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+.icono{
+
+    animation:flotar 4s ease-in-out infinite;
+
+}
+
+/* ===========================
+   GLASS
+=========================== */
+
+.aliasBox{
+
+    backdrop-filter:blur(10px);
+
+    -webkit-backdrop-filter:blur(10px);
+
+}
+
+/* ===========================
+   FOCUS
+=========================== */
+
+button:focus,
+
+a:focus{
+
+    outline:none;
+
+}
+
+/* ===========================
+   SELECCION
+=========================== */
+
+::selection{
+
+    background:var(--principal);
+
+    color:white;
+
+}
+/* ===========================
+   BOTON VOLVER ARRIBA
+=========================== */
+
+#topBtn{
+
+    position:fixed;
+
+    left:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--principal);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.35s;
+
+    z-index:999;
+
+    box-shadow:var(--sombra);
+
+}
+
+#topBtn.show{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+}
+
+#topBtn:hover{
+
+    transform:translateY(-6px);
+
+}
+
+/* ===========================
+   TOAST
+=========================== */
+
+.toast{
+
+    position:fixed;
+
+    left:50%;
+
+    bottom:100px;
+
+    transform:translateX(-50%);
+
+    background:#222;
+
+    color:white;
+
+    padding:15px 28px;
+
+    border-radius:40px;
+
+    opacity:0;
+
+    transition:.35s;
+
+    z-index:9999;
+
+    box-shadow:var(--sombra);
+
+}
+
+.toast.show{
+
+    opacity:1;
+
+}
+
+/* ===========================
+   LOADER
+=========================== */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    transition:1s;
+
+}
+
+.loader-circle{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    border:5px solid #eee;
+
+    border-top:5px solid var(--principal);
+
+    animation:girar 1s linear infinite;
+
+}
+
+@keyframes girar{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ===========================
+   ANIMACION GENERAL
+=========================== */
+
+.fade{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:1s;
+
+}
+
+.fade.visible{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ===========================
+   IMAGENES
+=========================== */
+
+.hero{
+
+    background-attachment:fixed;
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+    background-attachment:scroll;
+
+}
+
+}
+
+/* ===========================
+   SOMBRAS
+=========================== */
+
+section{
+
+    transition:.35s;
+
+}
+
+section:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ===========================
+   RESPONSIVE EXTRA
+=========================== */
+
+@media(max-width:500px){
+
+.hero h1{
+
+    font-size:48px;
+
+}
+
+.hero p{
+
+    font-size:15px;
+
+}
+
+section h2{
+
+    font-size:32px;
+
+}
+
+.icono{
+
+    font-size:42px;
+
+}
+
+.item{
+
+    width:82px;
+
+    height:82px;
+
+}
+
+.item span{
+
+    font-size:26px;
+
+}
+
+.item p{
+
+    font-size:12px;
+
+}
+
+#musicBtn{
+
+    width:52px;
+
+    height:52px;
+
+}
+
+#topBtn{
+
+    width:52px;
+
+    height:52px;
+
+}
+
+.aliasBox{
+
+    padding:15px;
+
+}
+
+}
+
+/* ===========================
+   TRANSICIONES
+=========================== */
+
+button,
+a,
+.item,
+.aliasBox,
+.icono{
+
+    transition:.3s ease;
+
+}
+
+/* ===========================
+   FIN
+=========================== */
